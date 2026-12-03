@@ -1,0 +1,4 @@
+# Code owners for this repository.
+# The default-branch ruleset requires a code owner's approval before a merge,
+# so a review by either maintainer account counts on every path.
+* @danielplohmann @malpedia
